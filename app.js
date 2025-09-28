@@ -41,3 +41,9 @@ app.post('/posts', async (req, res) => {
 });
 
 app.listen(8080);
+
+
+/**
+ * Note:
+ * Run `npm install` to install node packages and `npm start` to start node server
+ */
